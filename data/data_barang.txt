@@ -1,0 +1,4 @@
+KODE | NAMA BARANG | KATEGORI | STOK
+BRG-001 | Keyboard Mechanical | Aksesoris | 15
+BRG-002 | Mouse Wireless | Aksesoris | 24
+BRG-003 | Monitor 24 Inch | Display | 8
