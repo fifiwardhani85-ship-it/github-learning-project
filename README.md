@@ -5,8 +5,6 @@ Repository latihan individu PKL untuk mempelajari dan mempraktikkan dasar Git se
 
 ## Tujuan Project
 1. Memahami Git dan GitHub sebagai version control untuk kolaborasi pengembangan perangkat lunak.
-
->>>>>>> main
 2. Mempraktikkan perintah inti Git: `init`, `config`, `status`, `diff`, `add`, `commit`, dan `log`.
 3. Mempraktikkan sinkronisasi repository lokal dengan remote GitHub (`remote`, `push`, `pull`, `clone`).
 4. Mempraktikkan workflow kolaborasi menggunakan `branch`, `switch`, `merge`, dan Pull Request.
