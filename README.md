@@ -54,8 +54,8 @@ github-learning-project/
 | Repository setup | `git init -b main`, identitas Git, `.gitignore`, initial commit | Selesai |
 | Version control | Edit `data/data_barang.txt`, `git status`, `git diff`, `git add`, `git commit`, `git log` | Selesai |
 | Dokumentasi | Penyusunan `docs/git-basics.md`, `docs/git-workflow.md`, `docs/command-reference.md`, dan `screenshots/README.md` | Selesai |
-| Branching & merge | Branch `feature/update-documentation`, commit perubahan dokumentasi, dan merge/Pull Request ke `main` | Menunggu sinkronisasi GitHub |
-| Remote repository | Menghubungkan remote `origin`, `git push`, `git pull`, dan uji `git clone` | Menunggu konfirmasi upload ke GitHub |
+| Branching & merge | Branch `feature/update-documentation`, commit perubahan dokumentasi, Pull Request #1 di-merge ke `main` | Selesai |
+| Remote repository | Menghubungkan remote `origin`, `git push`, `git pull`, dan uji `git clone` | Selesai |
 
 ## Cara Menjalankan Contoh Program
 
