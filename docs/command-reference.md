@@ -18,9 +18,12 @@ Tabel berikut berisi perintah Git yang digunakan selama praktik pada repository 
 | `git init -b main` | Membuat repository lokal baru dengan branch utama `main` | `git init -b main` |
 | `git status` | Melihat status file (untracked, modified, staged) | `git status` |
 | `git diff` | Melihat perbedaan baris perubahan yang belum di-stage | `git diff data/data_barang.txt` |
+| `git diff --staged` | Melihat perbedaan perubahan yang sudah di-stage | `git diff --staged` |
 | `git add` | Memindahkan perubahan ke staging area | `git add src/hello.py` |
+| `git restore --staged` | Membatalkan stage file tanpa menghapus perubahan lokal | `git restore --staged nama_file` |
 | `git commit -m` | Menyimpan snapshot perubahan dari staging area | `git commit -m "Add basic Python example"` |
 | `git log --oneline` | Menampilkan riwayat commit secara ringkas | `git log --oneline` |
+| `git log --oneline --graph --all` | Menampilkan grafik riwayat commit dari semua branch | `git log --oneline --graph --all` |
 
 ## Branch dan Merge
 
