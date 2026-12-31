@@ -1,6 +1,7 @@
 # github-learning-project
 
 Repository latihan individu PKL untuk mempelajari dan mempraktikkan dasar Git serta GitHub dalam alur kerja pengembangan perangkat lunak.
+Repository latihan individu PKL untuk mempelajari dan mempraktikkan dasar Git serta GitHub dalam alur kerja pengembangan perangkat lunak.
 
 ## Tujuan Project
 
@@ -85,3 +86,5 @@ Ringkasan data barang (5 item):
 - [Alur Kerja Git dan GitHub](docs/git-workflow.md)
 - [Referensi Perintah Git](docs/command-reference.md)
 - [Checklist Bukti Screenshot](screenshots/README.md)
+Praktik verifikasi repository dilakukan melalui Debian Linux menggunakan koneksi SSH PuTTY.
+

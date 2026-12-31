@@ -4,3 +4,5 @@ BRG-002 | Mouse Wireless | Aksesoris | 24
 BRG-003 | Monitor 24 Inch | Display | 8
 BRG-004 | Kabel HDMI 2m | Kabel | 30
 BRG-005 | USB Hub 4 Port | Aksesoris | 12
+BRG-006 | Mouse Pad | Aksesoris | 15
+
