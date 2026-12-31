@@ -66,3 +66,20 @@ Langkah ringkas:
 Tulis pesan commit yang singkat, jelas, dan menjelaskan *apa* yang berubah:
 - Baik: `Initial project structure`, `Add basic Python example`, `Update sample inventory data`
 - Kurang jelas: `update`, `fix`, `coba`, `revisi 1`
+
+## 5. Checklist Code Review (Pull Request)
+
+Sebelum melakukan merge Pull Request ke `main`, periksa hal berikut:
+- Judul dan deskripsi PR menjelaskan perubahan yang dilakukan.
+- Tidak ada file sementara, cache (`__pycache__/`), atau credential sensitif yang ikut masuk.
+- Perubahan dokumentasi konsisten dengan struktur folder dan isi project sebenarnya.
+- Jika ada perubahan kode (`src/hello.py`), pastikan program masih berjalan tanpa error.
+
+## 6. Penanganan Masalah Umum
+
+| Kondisi | Penyebab Umum | Langkah Penanganan |
+| :--- | :--- | :--- |
+| `Author identity unknown` saat commit | `user.name` atau `user.email` belum diatur | Atur identitas dengan `git config --global user.name` dan `user.email` |
+| `rejected (non-fast-forward)` saat push | Remote memiliki commit baru yang belum ada di lokal | Jalankan `git pull origin main`, selesaikan konflik jika ada, lalu push ulang |
+| Merge conflict | Dua branch mengubah baris yang sama pada file yang sama | Buka file yang ditandai `<<<<<<<`, pilih isi akhir yang benar, hapus marker konflik, lalu `git add` dan `git commit` |
+| File sensitif tidak sengaja ter-stage | File belum masuk `.gitignore` | Jalankan `git restore --staged <file>` dan tambahkan polanya ke `.gitignore` |
